@@ -1,0 +1,21 @@
+{
+  "network": {
+    "host": "127.0.0.1",
+    "port": 65432
+  },
+  "simulation": {
+    "total_messages": 150,
+    "delay_seconds": 0.2,
+    "seed": 810103541
+  },
+  "scenario": {
+    "name": "temperature_monitoring",
+    "source_name": "pc",
+    "sensor_type": "temperature",
+    "unit": "C"
+  },
+  "thresholds": {
+    "critical": 45.0,
+    "sudden": 15.0
+  }
+}

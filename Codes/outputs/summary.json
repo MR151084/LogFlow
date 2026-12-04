@@ -1,0 +1,15 @@
+{
+    "total_raw_lines": 142,
+    "total_parsed": 139,
+    "total_invalid": 3,
+    "total_alerts": 28,
+    "metrics": {
+        "min": 0.88,
+        "max": 49.61,
+        "avg": 25.64
+    },
+    "seq_range": {
+        "start": 1,
+        "end": 145
+    }
+}
