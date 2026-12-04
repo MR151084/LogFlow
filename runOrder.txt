@@ -1,3 +1,0 @@
-python3 collector.py
-python3 producer.py
-python3 analyzer.py
